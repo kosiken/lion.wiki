@@ -6,7 +6,7 @@ hopelessly tied to mediocrity that you can literally feel hope
 leaving you as you are watching, it's quite dreadful. Enough said
 about basketball while a lot of us would rather have their holiday go like this
 
-![Partee](./undraw_having_fun_iais.png)
+![Partee](https://raw.githubusercontent.com/kosiken/lion/master/undraw_having_fun_iais.png)
 
 _Mr Okereke_ and the others imagined it going like this
 
