@@ -6,11 +6,11 @@ hopelessly tied to mediocrity that you can literally feel hope
 leaving you as you are watching, it's quite dreadful. Enough said
 about basketball while a lot of us would rather have their holiday go like this
 
-![Partee](./undraw_having_fun_iais.png)
+![Partee](https://raw.githubusercontent.com/kosiken/lion/master/undraw_having_fun_iais.png)
 
 _Mr Okereke_ and the others imagined it going like this
 
-![code](./undraw_code_review_l1q9.png)
+![code](https://raw.githubusercontent.com/kosiken/lion/master/undraw_code_review_l1q9.png)
 
 There's an igbo proverb that says _O rie ka osi erie, ihe o koo koo_ which translated to english means
 absolutely nothing useful, I don't even know why I brought it up. So in the spirit of
@@ -47,7 +47,7 @@ While I vouch for the validity of this code let me state the following
 - If your matric is longer than 15 something is wrong with you
 - This is guarnteed to work only under these settings
 
-![settings](./cen511ass.png)
+![settings](https://raw.githubusercontent.com/kosiken/lion/master/cen511ass.png)
 
 ## Code
 
@@ -317,7 +317,7 @@ I hope this document finds you in good terms and I beseech you to have a
 wonderful christmas. Beseech what does it even mean and why was Apostle Paul
 always beseeching people
 
-![Christmas](./undraw_christmas_tree_56sw.png)
+![Christmas](https://raw.githubusercontent.com/kosiken/lion/master/undraw_christmas_tree_56sw.png)
 
 ## Credits
 
