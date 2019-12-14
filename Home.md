@@ -324,6 +324,6 @@ always beseeching people
 All illustrations from [Undraw](https://undraw.co) and is used under the [license](https://undraw.co/license)
 Edsim is a registered product for [Edsim](https://www.edsim51.com/) pictures
 of the Edsim software are only included for illustration purposes and is in no way affiliated with Allison Kosy.
-Brand names and or logos used are registered trademarks of their respected owners. Are included on educational
-basis and do not represent any association with Allison Kosy
+Brand names and or logos used are registered trademarks of their respected owners they are included  educational
+purposes and do not represent any association with Allison Kosy
 
